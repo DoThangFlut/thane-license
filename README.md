@@ -1,0 +1,2 @@
+# thane-license
+Check License
